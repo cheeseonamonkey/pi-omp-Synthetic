@@ -1,0 +1,46 @@
+{
+  "name": "pi-omp-synthetic",
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/run-tests.mjs",
+    "test:fixtures": "node --test tests/fixtures.test.mjs",
+    "test:syntax": "node scripts/run-tests.mjs --syntax"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "version": "0.1.0",
+  "pi": {
+    "extensions": [
+      "src/adapters/pi-entry.ts"
+    ]
+  },
+  "omp": {
+    "extensions": [
+      "src/adapters/omp-entry.ts"
+    ]
+  },
+  "description": "Dynamic Synthetic provider for Pi and Oh My Pi with live per-token pricing, verified model metadata and a verified selection gate.",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-coding-agent",
+    "omp",
+    "omp-plugin",
+    "oh-my-pi",
+    "synthetic",
+    "synthetic-ai",
+    "llm",
+    "provider"
+  ],
+  "files": [
+    "src/",
+    "README.md",
+    "SPEC.md"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "license": "SEE LICENSE IN LICENSE"
+}
